@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reliable Construction & Moving Services</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f4f4f4;
+    color: #333;
+}
+
+header {
+    background: #111;
+    color: white;
+    padding: 30px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 32px;
+}
+
+header p {
+    margin-top: 10px;
+    font-size: 16px;
+}
+
+.container {
+    padding: 20px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.section {
+    background: white;
+    padding: 20px;
+    margin: 15px 0;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+h2 {
+    color: #222;
+}
+
+.services ul {
+    list-style: none;
+    padding: 0;
+}
+
+.services li {
+    padding: 8px 0;
+    font-size: 16px;
+}
+
+.button {
+    display: inline-block;
+    background: #ff6600;
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #111;
+    color: white;
+    margin-top: 20px;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <h1>Reliable Construction & Moving Services</h1>
+    <p>Construction • Renovations • House Moving Help • Junk Removal</p>
+</header>
+
+<div class="container">
+
+    <div class="section">
+        <h2>Welcome</h2>
+        <p>
+            We provide fast, reliable, and affordable services for all your home and business needs.
+            From construction work to moving help and junk removal, we get the job done right.
+        </p>
+        <a class="button" href="#contact">Get a Free Quote</a>
+    </div>
+
+    <div class="section services">
+        <h2>Our Services</h2>
+        <ul>
+            <li>🧱 Construction & General Repairs</li>
+            <li>🏡 Home Renovations</li>
+            <li>🚚 House Moving Help (loading, unloading, packing)</li>
+            <li>🗑️ Junk & Garbage Removal</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>About Us</h2>
+        <p>
+            We are a hardworking and reliable team focused on quality service and customer satisfaction.
+            No job is too big or too small — we handle every project with care and professionalism.
+        </p>
+    </div>
+
+    <div class="section" id="contact">
+        <h2>Contact</h2>
+        <p>📞 Phone: <strong>Your Number Here</strong></p>
+        <p>📧 Email: <strong>Your Email Here</strong></p>
+        <p>📍 Serving New Jersey & Surrounding Areas</p>
+
+        <a class="button" href="tel:YOURNUMBER">Call Now</a>
+    </div>
+
+</div>
+
+<footer>
+    © 2026 Reliable Construction & Moving Services
+</footer>
+
+</body>
+</html>
